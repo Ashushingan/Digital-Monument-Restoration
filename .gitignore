@@ -1,0 +1,44 @@
+# Node.js
+**/node_modules/
+
+# Next.js / React build artifacts
+**/frontend./frontend/.next/
+**/frontend./frontend/out/
+**/frontend./frontend/build/
+
+# Python Virtual Environments
+**/venv/
+**/.venv/
+**/ENV/
+**/env/
+
+# Python caching and compiling
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+
+# Project Logs
+logs/
+*.log
+**/logs/
+**/logs/*.log
+
+# HuggingFace / AI Service Local Model Caches (several gigabytes of weights)
+**/ai-service/model_cache/
+
+# Local configuration / environment files (contain credentials/keys)
+.env
+.env.local
+.env.*
+!.env.example
+!.env.local.example
+**/backend./backend/.env
+**/frontend./frontend/.env.local
+**/ai-service/.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
